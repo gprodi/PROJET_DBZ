@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DBZ Mini-site — Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="page-contact">
+
+    <header class="site-header">
+        <div class="container header-row">
+            <a href="index.html" class="brand">DBZ Fan</a>
+            
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="personnages.html">Personnages</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Changer de thème" aria-pressed="false">🌙</button>
+                <button class="burger" id="burger-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="container contact-form">
+            <h1>Nous Contacter</h1>
+            <p>Une question, une suggestion ou simplement envie de discuter ? Utilisez le formulaire ci-dessous. (Note : formulaire de démonstration)</p>
+
+            <form action="#" method="post">
+                <label for="name">Nom</label>
+                <input type="text" id="name" name="name" placeholder="Son Goku" required>
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="goku@capsulecorp.com" required>
+                
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Je cherche des Dragon Balls, vous en auriez vu ?" required></textarea>
+                
+                <button type="submit" class="btn">Envoyer le message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 DBZ Fan Site — Un projet modernisé.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

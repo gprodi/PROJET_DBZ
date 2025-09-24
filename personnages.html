@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DBZ Mini-site — Personnages</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="page-personnages">
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand">DBZ Fan</a>
+      
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="personnages.html" aria-current="page">Personnages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Changer de thème" aria-pressed="false">🌙</button>
+        <button class="burger" id="burger-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Personnages Légendaires</h1>
+    
+    <div class="character-grid">
+      <article class="character-card">
+        <img src="images/sangoku.jpg" alt="Portrait de Son Goku">
+        <h2>Son Goku</h2>
+        <p class="origin">Saiyan</p>
+        <ul class="stats">
+          <li><strong>Puissance :</strong> 90 000+ (est.)</li>
+          <li><strong>Niveau Clé :</strong> Ultra Instinct</li>
+        </ul>
+      </article>
+
+      <article class="character-card">
+        <img src="images/vegeta.jpg" alt="Portrait de Vegeta">
+        <h2>Vegeta</h2>
+        <p class="origin">Saiyan</p>
+        <ul class="stats">
+          <li><strong>Puissance :</strong> 87 000+ (est.)</li>
+          <li><strong>Niveau Clé :</strong> Super Saiyan Blue</li>
+        </ul>
+      </article>
+
+      <article class="character-card">
+        <img src="images/piccolo.jpg" alt="Portrait de Piccolo">
+        <h2>Piccolo</h2>
+        <p class="origin">Namek</p>
+        <ul class="stats">
+          <li><strong>Puissance :</strong> 4 500+ (est.)</li>
+          <li><strong>Niveau Clé :</strong> Fusion Namek</li>
+        </ul>
+      </article>
+
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 DBZ Fan Site — Un projet modernisé.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

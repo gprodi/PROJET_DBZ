@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-g">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DBZ Mini-site — Accueil</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="page-index">
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand">DBZ Fan</a>
+      
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="personnages.html">Personnages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Changer de thème" aria-pressed="false">🌙</button>
+        <button class="burger" id="burger-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>L'univers infini de Dragon Ball Z</h1>
+      <p>Plongez au cœur des sagas, découvrez des personnages légendaires et revivez les combats qui ont marqué des générations.</p>
+      <a class="btn" href="personnages.html">Explorer les Personnages</a>
+    </section>
+
+    <div class="video-container container">
+      <iframe 
+        src="https://www.youtube.com/embed/lk7vlNKophY?autoplay=1&mute=1&rel=0&loop=1&playlist=lk7vlNKophY" 
+        title="Vidéo d'ambiance Dragon Ball Z" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 DBZ Fan Site — Un projet modernisé.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
